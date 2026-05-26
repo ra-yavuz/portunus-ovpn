@@ -1,0 +1,10 @@
+dist/
+*.deb
+*.buildinfo
+*.changes
+debian/.debhelper/
+debian/portunus-ovpn/
+debian/files
+debian/debhelper-build-stamp
+debian/*.substvars
+debian/*.log

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>portunus-ovpn: Native KDE Plasma 6 panel widget for switching OpenVPN connections.</title>
+<meta name="description" content="portunus-ovpn is a native KDE Plasma 6 panel widget that imports, edits, removes, exports and toggles OpenVPN connections through NetworkManager. One VPN active at a time by default. Uses the standard nmcli + NetworkManager + KWallet stack already on KDE.">
+<meta name="author" content="Ramazan Yavuz">
+<meta name="keywords" content="portunus-ovpn, openvpn gui, kde plasma 6 vpn widget, plasmoid, networkmanager, nmcli, kwallet, vpn switcher, openvpn linux gui, ovpn import, ramazan yavuz">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://ra-yavuz.github.io/portunus-ovpn/">
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.55; }
+  h1 { margin-bottom: 0.25rem; }
+  .tagline { color: #777; margin-top: 0; font-size: 1.05rem; }
+  .disclaimer { border-left: 4px solid #c46; padding: 0.75rem 1rem; background: rgba(204,80,100,0.08); margin: 1.5rem 0; border-radius: 4px; font-size: 0.95rem; }
+  code, pre { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  pre { background: rgba(127,127,127,0.12); padding: 0.6rem 0.8rem; border-radius: 4px; overflow-x: auto; }
+  a { color: #2a6ac9; }
+  footer { margin-top: 3rem; color: #888; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+  <h1>portunus-ovpn</h1>
+  <p class="tagline">Native KDE Plasma 6 panel widget for switching OpenVPN connections.</p>
+
+  <p>Import, edit, remove and toggle <code>.ovpn</code> profiles from your panel. One VPN active at a time by default; flip a setting to allow multiple (intended for split-tunnel combos). Per-connection remember-passphrase toggle, backed by NetworkManager secret flags and KWallet. No second VPN daemon, no third-party PPA.</p>
+
+  <div class="disclaimer">
+    <strong>Disclaimer / no warranty.</strong>
+    This software toggles VPN connections, runs <code>nmcli</code> on your behalf, imports profile files (including private keys), and asks NetworkManager and KWallet to store key passphrases for you. It is provided <em>as is, without warranty of any kind</em>. You alone are responsible for any damage to hardware, data, network or system; the author is not liable. You are responsible for the contents of the <code>.ovpn</code> profiles you import. See the full disclaimer in <a href="https://github.com/ra-yavuz/portunus-ovpn/blob/main/README.md">README.md</a>.
+  </div>
+
+  <h2>Install (from source)</h2>
+  <pre>git clone https://github.com/ra-yavuz/portunus-ovpn.git
+cd portunus-ovpn
+make dev</pre>
+  <p>Then right-click your KDE panel, <strong>Add or Manage Widgets</strong>, search <strong>portunus-ovpn</strong>, and drag it onto the panel.</p>
+
+  <h2>Links</h2>
+  <ul>
+    <li><a href="https://github.com/ra-yavuz/portunus-ovpn">GitHub repository</a></li>
+    <li><a href="https://github.com/ra-yavuz/portunus-ovpn/blob/main/README.md">Full README and disclaimer</a></li>
+    <li><a href="https://github.com/ra-yavuz/portunus-ovpn/blob/main/LICENSE">MIT License</a></li>
+  </ul>
+
+  <footer>
+    &copy; 2026 Ramazan Yavuz. <a href="https://ramazan-yavuz.tr">ramazan-yavuz.tr</a>.
+  </footer>
+</body>
+</html>

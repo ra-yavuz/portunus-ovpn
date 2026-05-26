@@ -1,0 +1,9 @@
+portunus-ovpn (0.1.0-1) unstable; urgency=low
+
+  * Initial release.
+  * KDE Plasma 6 panel widget for OpenVPN profile switching via NetworkManager.
+  * Per-connection toggle with single-active default and optional multi-active mode.
+  * Import .ovpn, add manually, edit (remember passphrase), export, remove.
+  * Surfaces NetworkManager's "needs secret" state explicitly instead of hanging.
+
+ -- Ramazan Yavuz <yavuzramazan1994@gmail.com>  Tue, 26 May 2026 12:00:00 +0000

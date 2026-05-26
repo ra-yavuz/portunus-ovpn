@@ -1,0 +1,46 @@
+Source: portunus-ovpn
+Section: utils
+Priority: optional
+Maintainer: Ramazan Yavuz <yavuzramazan1994@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/ra-yavuz/portunus-ovpn
+Vcs-Git: https://github.com/ra-yavuz/portunus-ovpn.git
+Vcs-Browser: https://github.com/ra-yavuz/portunus-ovpn
+Rules-Requires-Root: no
+
+Package: portunus-ovpn
+Architecture: all
+Depends: ${misc:Depends},
+         network-manager (>= 1.40),
+         network-manager-openvpn,
+         plasma-workspace (>= 6.0)
+Recommends: qml6-module-qtquick-controls,
+            qml6-module-qtquick-dialogs,
+            qml6-module-qtquick-layouts,
+            qml6-module-org-kde-kirigami,
+            qml6-module-org-kde-plasma-components,
+            qml6-module-org-kde-plasma-extras,
+            qml6-module-org-kde-plasma-plasmoid,
+            qml6-module-org-kde-plasma-plasma5support,
+            kwalletmanager
+Description: KDE Plasma 6 panel widget for switching OpenVPN connections
+ portunus-ovpn is a native KDE Plasma 6 panel widget that imports, edits,
+ removes, exports and toggles OpenVPN connections through NetworkManager.
+ One VPN can be active at a time by default; multiple-active mode is
+ available for split-tunnel combinations.
+ .
+ The widget drives the standard nmcli + NetworkManager + KWallet stack
+ that ships with KDE. There is no second VPN daemon, no third-party PPA,
+ and no parallel secret store. The per-connection "remember passphrase"
+ toggle flips NetworkManager's secret flag for the private-key passphrase
+ to agent-owned so KWallet keeps it.
+ .
+ DISCLAIMER: This software toggles VPN connections, runs nmcli on your
+ behalf, imports profile files (including private keys), and asks
+ NetworkManager + KWallet to store key passphrases for you. It is
+ provided AS IS, WITHOUT WARRANTY OF ANY KIND. The author is not liable
+ for any damage to hardware, data, network, traffic exposure, or
+ security. You are responsible for the contents of the .ovpn profiles
+ you import. See /usr/share/doc/portunus-ovpn/README.md for the full
+ disclaimer.

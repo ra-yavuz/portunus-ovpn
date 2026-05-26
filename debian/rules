@@ -1,0 +1,11 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_install:
+	$(MAKE) -C $(CURDIR) install DESTDIR=$(CURDIR)/debian/portunus-ovpn PREFIX=/usr
+
+override_dh_auto_test:
+	# No tests; QML behavior is verified manually against a running Plasma session.
+	true

@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "yavuzramazan1994@gmail.com",
+                "Name": "Ramazan Yavuz"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Switch OpenVPN connections from the Plasma panel: import, edit, remove and toggle .ovpn profiles, one active at a time. Drives NetworkManager. Provided AS IS, without warranty of any kind.",
+        "Icon": "network-vpn",
+        "Id": "com.github.ra-yavuz.portunus-ovpn",
+        "License": "MIT",
+        "Name": "portunus-ovpn",
+        "Version": "0.1.0",
+        "Website": "https://github.com/ra-yavuz/portunus-ovpn"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-NotificationArea": true
+}
